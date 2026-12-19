@@ -1,127 +1,154 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CyberPracticesSL/.github/main/assets/corporate-banner.png" alt="CyberPractices - Cybersecurity Research, Engineering & Innovation" width="100%">
+<img src="https://raw.githubusercontent.com/CyberPracticesSL/.github/main/assets/corporate-banner.png" alt="CyberPractices - Investigación, ingeniería e innovación en ciberseguridad" width="100%">
 
-[![Website](https://img.shields.io/badge/Website-CyberPractices-E52E55?style=for-the-badge)](https://www.cyberpractices.es)
+[![Web](https://img.shields.io/badge/Web-CyberPractices-E52E55?style=for-the-badge)](https://www.cyberpractices.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-CyberPractices-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/cyberpractices-slu-14045a3b8/)
 [![Instagram](https://img.shields.io/badge/Instagram-CyberPractices-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/cyberpractices/)
-[![Contact](https://img.shields.io/badge/Contact-Email-64748B?style=for-the-badge)](mailto:formacion@cyberpractices.es)
+[![Contacto](https://img.shields.io/badge/Contacto-Email-64748B?style=for-the-badge)](mailto:formacion@cyberpractices.es)
+
+![Idioma](https://img.shields.io/badge/Idioma-Español-E52E55?style=flat-square)
+![Investigación](https://img.shields.io/badge/Investigación-Ciberseguridad-192B37?style=flat-square)
+![Publicación](https://img.shields.io/badge/Publicación-Progresiva-64748B?style=flat-square)
 
 </div>
 
 ---
 
-## About CyberPractices
+## Sobre CyberPractices
 
-CyberPractices, SLU is a Spanish cybersecurity company focused on cybersecurity research, security engineering, technological innovation and professional education.
+CyberPractices, SLU es una empresa española especializada en investigación en ciberseguridad, ingeniería de seguridad, innovación tecnológica y formación profesional.
 
-This GitHub organization serves as our official platform for sharing cybersecurity projects, technical documentation, research, practical laboratories and educational resources.
+Esta organización de GitHub constituye nuestra plataforma oficial para compartir proyectos de ciberseguridad, documentación técnica, investigaciones, herramientas, laboratorios prácticos y recursos educativos.
 
-Our mission is to promote practical cybersecurity knowledge through research, experimentation and responsible technological development.
+Nuestra misión es fomentar el conocimiento práctico de la ciberseguridad mediante la investigación, la experimentación, la formación y el desarrollo tecnológico responsable.
 
 ---
 
-## Our Cybersecurity Domains
+## Compromiso con la comunidad hispanohablante
 
-| Domain | Research & Development Areas |
+CyberPractices apuesta por la divulgación del conocimiento técnico y profesional en ciberseguridad en español.
+
+El idioma oficial de esta organización es el español. Nuestros proyectos, manuales, investigaciones, laboratorios y recursos educativos se publicarán principalmente en este idioma.
+
+Nuestro objetivo es contribuir al crecimiento de la comunidad hispanohablante de ciberseguridad, facilitando el acceso a contenidos técnicos, prácticos y especializados.
+
+Se mantendrá la terminología original de las tecnologías, herramientas, protocolos y estándares internacionales cuando resulte necesario.
+
+---
+
+## Nuestras áreas de ciberseguridad
+
+| Área | Líneas de investigación y desarrollo |
 | :--- | :--- |
-| 🔴 **Offensive Security** | Penetration testing, vulnerability assessment, red teaming and offensive security research. |
-| 🔵 **Defensive Security** | Blue teaming, threat detection, incident response, security monitoring and cyber defense. |
-| 🟣 **Cyber Threat Intelligence** | OSINT, threat intelligence, threat monitoring, intelligence analysis and threat actor research. |
-| ⚪ **Security Architecture** | Security engineering, secure design, system hardening, network security and security frameworks. |
-| 🟢 **Digital Forensics** | Digital evidence acquisition, forensic analysis, investigation and incident reconstruction. |
-| 🟠 **Hardware Security & Research** | Hardware devices, embedded systems, firmware, wireless technologies and practical security laboratories. |
+| 🔴 **Ciberseguridad ofensiva** | Pruebas de penetración, análisis de vulnerabilidades, Red Team e investigación ofensiva. |
+| 🔵 **Ciberseguridad defensiva** | Blue Team, detección de amenazas, respuesta a incidentes, monitorización y ciberdefensa. |
+| 🟣 **Inteligencia de ciberamenazas** | OSINT, Cyber Threat Intelligence, cibervigilancia, análisis de inteligencia e investigación de amenazas. |
+| ⚪ **Arquitectura de seguridad** | Ingeniería de seguridad, diseño seguro, bastionado de sistemas, seguridad de redes y marcos de seguridad. |
+| 🟢 **Informática forense** | Adquisición de evidencias digitales, análisis forense, investigación y reconstrucción de incidentes. |
+| 🟠 **Seguridad e investigación de hardware** | Dispositivos físicos, sistemas embebidos, firmware, tecnologías inalámbricas y laboratorios de seguridad. |
 
 ---
 
-## Hardware Security & Research
+## Seguridad e investigación de hardware
 
-Our hardware research area focuses on the configuration, deployment, experimentation and security assessment of cybersecurity devices and embedded systems.
+Nuestra área de investigación de hardware está orientada a la configuración, instalación, experimentación y evaluación de seguridad de dispositivos físicos y sistemas embebidos.
 
-Research and educational projects include:
+Entre nuestras líneas de investigación y formación se incluyen:
 
-- Flipper Zero
-- Proxmark3
-- ESP32 Development Boards
-- ESP32 Marauder
-- RFID and NFC Technologies
-- Radio Frequency Technologies
-- Wi-Fi and Bluetooth Security
-- FIDO2 and Hardware Security Keys
-- Firmware and Embedded Systems
+- Flipper Zero.
+- Proxmark3.
+- Placas de desarrollo ESP32.
+- ESP32 Marauder.
+- Tecnologías RFID y NFC.
+- Tecnologías de radiofrecuencia.
+- Seguridad Wi-Fi y Bluetooth.
+- FIDO2 y llaves físicas de seguridad.
+- Firmware y sistemas embebidos.
 
-This area will include installation guides, configuration procedures, technical documentation and practical cybersecurity laboratories.
-
----
-
-## Projects & Resources
-
-Our repositories will include:
-
-- Cybersecurity Tools
-- Security Research Projects
-- Practical Cybersecurity Laboratories
-- Technical Documentation
-- Installation and Configuration Guides
-- Proof-of-Concept Projects
-- Security Automation
-- Artificial Intelligence Applied to Cybersecurity
-- Educational Resources
+Esta área incluirá manuales de instalación, procedimientos de configuración, documentación técnica, proyectos de investigación y laboratorios prácticos de ciberseguridad.
 
 ---
 
-## Repository Roadmap & Progressive Publication
+## Proyectos y recursos
 
-> **The current repository content represents only a portion of our existing cybersecurity resources.**
+Nuestros repositorios incluirán:
 
-CyberPractices maintains an extensive collection of cybersecurity projects, research, technical documentation, tools and practical laboratories developed over time.
-
-This GitHub organization represents a new stage in our commitment to sharing cybersecurity knowledge with the professional community.
-
-Existing resources will be progressively reviewed, updated, organized and published across our six cybersecurity domains.
-
-Our publication roadmap includes:
-
-- Migration of existing cybersecurity projects.
-- Publication of technical documentation and configuration guides.
-- Release of practical laboratories and educational resources.
-- Publication of internally developed cybersecurity tools.
-- Continuous updates and new research projects.
-
-We prioritize quality, technical accuracy, security and responsible publication over the volume of published content.
-
-Follow this organization to stay informed about upcoming releases and new cybersecurity resources.
+- Herramientas de ciberseguridad.
+- Proyectos de investigación.
+- Laboratorios prácticos.
+- Documentación técnica.
+- Manuales de instalación y configuración.
+- Pruebas de concepto (PoC).
+- Automatización de tareas de seguridad.
+- Inteligencia artificial aplicada a la ciberseguridad.
+- Recursos educativos y formativos.
+- Metodologías y procedimientos técnicos.
+- Buenas prácticas de seguridad.
 
 ---
 
-## Responsible Security Research
+## Hoja de ruta y publicación progresiva
 
-CyberPractices promotes ethical cybersecurity research, responsible disclosure and authorized security testing.
+> **El contenido actualmente disponible en GitHub representa únicamente una parte de los recursos de ciberseguridad desarrollados por CyberPractices.**
 
-All tools, documentation and educational resources published within this organization are intended for legitimate research, professional education and authorized security assessments.
+CyberPractices dispone de una amplia colección de proyectos, investigaciones, herramientas, documentación técnica y laboratorios prácticos desarrollados a lo largo del tiempo.
 
-Users are responsible for ensuring that their activities comply with applicable laws and authorization requirements.
+La creación de esta organización en GitHub representa una nueva etapa en nuestro compromiso con la divulgación del conocimiento y la comunidad profesional de ciberseguridad.
+
+Los recursos existentes serán revisados, actualizados, organizados y publicados progresivamente en nuestras seis áreas de especialización.
+
+Nuestra hoja de ruta contempla:
+
+- Migración progresiva de proyectos existentes.
+- Publicación de documentación técnica.
+- Publicación de manuales de instalación y configuración.
+- Incorporación de laboratorios prácticos y recursos educativos.
+- Publicación de herramientas de desarrollo propio.
+- Incorporación de investigaciones y nuevos proyectos.
+- Actualización y mantenimiento de los recursos publicados.
+
+Priorizamos la calidad, el rigor técnico, la seguridad y la publicación responsable frente al volumen de contenido disponible.
+
+Sigue nuestra organización para conocer las próximas publicaciones, herramientas, investigaciones y recursos de ciberseguridad.
 
 ---
 
-## Founder & Maintainer
+## Investigación responsable y uso ético
+
+CyberPractices promueve la investigación ética en ciberseguridad, la divulgación responsable de vulnerabilidades y la realización de pruebas de seguridad debidamente autorizadas.
+
+Las herramientas, investigaciones, documentación y recursos educativos publicados en esta organización están destinados a:
+
+- Investigación legítima en ciberseguridad.
+- Formación profesional.
+- Experimentación en entornos controlados.
+- Evaluaciones de seguridad autorizadas.
+- Mejora de las capacidades de prevención y defensa.
+
+Los usuarios son responsables de garantizar que sus actividades se ajusten a la legislación aplicable y cuenten con las autorizaciones correspondientes.
+
+---
+
+## Fundador y responsable del proyecto
 
 **Elvis Manuel Garrido Romero**
 
-- GitHub: [@cyber1914](https://github.com/cyber1914)
-- LinkedIn: [Professional Profile](https://www.linkedin.com/in/elvis-garrido-romero-58618991/)
+- GitHub personal: [@cyber1914](https://github.com/cyber1914)
+- LinkedIn: [Perfil profesional](https://www.linkedin.com/in/elvis-garrido-romero-58618991/)
 
 ---
 
-## Contact
+## Contacto
 
-| Channel | Information |
+| Canal | Información |
 | :--- | :--- |
-| Company | CyberPractices, SLU |
-| Website | [www.cyberpractices.es](https://www.cyberpractices.es) |
-| Email | [formacion@cyberpractices.es](mailto:formacion@cyberpractices.es) |
-| Location | Spain |
+| Empresa | CyberPractices, SLU |
+| Página web | [www.cyberpractices.es](https://www.cyberpractices.es) |
+| Correo electrónico | [formacion@cyberpractices.es](mailto:formacion@cyberpractices.es) |
+| Ubicación | España |
+| Idioma oficial | Español |
 | GitHub | [CyberPracticesSL](https://github.com/CyberPracticesSL) |
 
 ---
@@ -130,7 +157,9 @@ Users are responsible for ensuring that their activities comply with applicable 
 
 **CyberPractices**
 
-*Research. Innovate. Secure.*
+*Investigar. Innovar. Proteger.*
+
+**Investigación · Ingeniería · Formación**
 
 © 2026 CyberPractices, SLU
 
