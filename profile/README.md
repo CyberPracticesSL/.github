@@ -1,11 +1,8 @@
 
+
 <div align="center">
 
-# CyberPractices
-
-### Investigación, ingeniería e innovación en ciberseguridad
-
-**Investigación · Ingeniería · Formación**
+<img src="https://raw.githubusercontent.com/CyberPracticesSL/.github/main/assets/corporate-banner.png" alt="CyberPractices - Investigación, ingeniería e innovación en ciberseguridad" width="100%">
 
 [![Web](https://img.shields.io/badge/Web-CyberPractices-E52E55?style=for-the-badge)](https://www.cyberpractices.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-CyberPractices-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/cyberpractices-slu-14045a3b8/)
